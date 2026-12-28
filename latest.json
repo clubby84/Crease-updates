@@ -1,6 +1,6 @@
 {
- "code": 21,
- "name": "3.9",
- "notes": "Customer cards with notes and one-tap calls, and leave-by times on the clock ring.",
- "sha256": "9bb83657f3e3ddbe507592e86ef19c8c2a590de66432efb72bbb4ff72759f562"
+ "code": 22,
+ "name": "4.0",
+ "notes": "Aberdeen's league table on the news page, live score on the clock ring, and a goal flash.",
+ "sha256": "f3f73bbfb4344234cf8a0d3242687ee845f6617cda3014baff7590b41d2e4a5b"
 }
