@@ -1,6 +1,6 @@
 {
- "code": 22,
- "name": "4.0",
- "notes": "Aberdeen's league table on the news page, live score on the clock ring, and a goal flash.",
- "sha256": "f3f73bbfb4344234cf8a0d3242687ee845f6617cda3014baff7590b41d2e4a5b"
+ "code": 23,
+ "name": "4.1",
+ "notes": "Car mode: directions to your next visit, a call button, your apps and charging, when you connect to the car.",
+ "sha256": "0f353951c65c8a8527bd5783cf5926fc0e882dd78d791460b35913d4abb0c825"
 }
