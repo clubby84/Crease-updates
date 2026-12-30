@@ -1,6 +1,6 @@
 {
- "code": 24,
- "name": "4.2",
- "notes": "The front screen turns sideways with the phone, with its own layout.",
- "sha256": "bfa210f474d743331485b52e44f6011b732263323dec64d37cb12cb729a2ecc3"
+ "code": 25,
+ "name": "4.3",
+ "notes": "More stable when turning and folding, and Crease now records what went wrong if it ever crashes.",
+ "sha256": "4a33946640879c2693a67a9985775b656136c2303548c8045dc6b3b311972ef3"
 }
