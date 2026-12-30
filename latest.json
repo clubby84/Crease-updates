@@ -1,6 +1,6 @@
 {
- "code": 23,
- "name": "4.1",
- "notes": "Car mode: directions to your next visit, a call button, your apps and charging, when you connect to the car.",
- "sha256": "0f353951c65c8a8527bd5783cf5926fc0e882dd78d791460b35913d4abb0c825"
+ "code": 24,
+ "name": "4.2",
+ "notes": "The front screen turns sideways with the phone, with its own layout.",
+ "sha256": "bfa210f474d743331485b52e44f6011b732263323dec64d37cb12cb729a2ecc3"
 }
